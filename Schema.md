@@ -38,9 +38,11 @@
 | id              | bigint        | not null, primary key |
 | price           | bigdecimal    | not null              |
 | description     | text          | not null              |
+| name            | string        | not null              |
 | created_at      | datetime      | not null              |
 | updated_at      | datetime      | not null              |
 
+ - indexed on `name`
  - `has_many reviews`
  - `has_many review_scores`
 
