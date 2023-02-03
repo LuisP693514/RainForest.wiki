@@ -9,9 +9,9 @@
  - `/cart`
    - `cartIndex`
      - `cartIndexItems`
- - `/products/:product_id`
+ - `/products/:productId`
    - `products show`
  - `/products`
    - `productsIndex`
- - `/products/:product_id/reviews`
+ - `/products/:productId/reviews`
    - `reviewsIndex`
