@@ -23,7 +23,7 @@
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
 | `id`            | bigint        | not null, primary key |
-| `product_id`    | bigint        | not null, foreign key |
+| `product_id`    | bigint        | foreign key    |
 | `user_id`         | bigint        | not null, foreign key |
 | `created_at`      | datetime      | not null              |
 | `updated_at`      | datetime      | not null              |
