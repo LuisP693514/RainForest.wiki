@@ -44,15 +44,15 @@
     reviews: {
       1: {
         id: 1,
-        user_id: 3,
-        product_id: 14,
+        userId: 3,
+        productId: 14,
         body: 'Loved the water, will buy again!!!',
         score: 5
       },
       2: {
         id: 2,
-        user_id: 1,
-        product_id: 4,
+        userId: 1,
+        productId: 4,
         body: 'Why would I ever need to buy a giant leaf? That price is ridiculous!',
         score: 1
       }
