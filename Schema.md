@@ -22,11 +22,11 @@
 
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
-| id              | bigint        | not null, primary key |
-| product_id      | bigint        | not null, foreign key |
-| user_id         | bigint        | not null, foreign key |
-| created_at      | datetime      | not null              |
-| updated_at      | datetime      | not null              |
+| `id`            | bigint        | not null, primary key |
+| `product_id`    | bigint        | not null, foreign key |
+| `user_id`         | bigint        | not null, foreign key |
+| `created_at`      | datetime      | not null              |
+| `updated_at`      | datetime      | not null              |
 
  - `belongs_to user`
  - `has_many products`
@@ -35,12 +35,12 @@
 
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
-| id              | bigint        | not null, primary key |
-| price           | bigdecimal    | not null              |
-| description     | text          | not null              |
-| name            | string        | not null              |
-| created_at      | datetime      | not null              |
-| updated_at      | datetime      | not null              |
+| `id`              | bigint        | not null, primary key |
+| `price`           | bigdecimal    | not null              |
+| `description `    | text          | not null              |
+| `name`            | string        | not null              |
+| `created_at`      | datetime      | not null              |
+| `updated_at`      | datetime      | not null              |
 
  - indexed on `name`
  - `has_many reviews`
@@ -50,13 +50,13 @@
 
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
-| id              | bigint        | not null, primary key          |
-| body            | text          | not null                       |
-| user_id         | bigint        | not null, foreign key, indexed |
-| product_id      | bigint        | not null, foreign key          |
-| score           | int           | not null                       |
-| created_at      | datetime      | not null                       |
-| updated_at      | datetime      | not null                       |
+| `id`             | bigint        | not null, primary key          |
+| `body`            | text          | not null                       |
+| `user_id`         | bigint        | not null, foreign key, indexed |
+| `product_id`      | bigint        | not null, foreign key          |
+| `score`          | int           | not null                       |
+| `created_at`      | datetime      | not null                       |
+| `updated_at`      | datetime      | not null                       |
 
  - indexed on `user_id`
  - `belongs_to product`
