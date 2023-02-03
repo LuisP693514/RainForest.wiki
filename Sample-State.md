@@ -20,23 +20,12 @@
       }
     },
     cart: {
-      user: {
-        id: 3,
-        username: 'bigArrau22',
-        email: 'turtle@forest.go' 
-      },
       products: {
         4: {
-          id: 4,
-          price: 40.54,
-          description: 'It is a giant leaf',
-          name: 'Big Tree Leaf'
+          productId: 4
         },
         14: {
-          id: 14,
-          price: 2.00,
-          description: 'Nice clean river water',
-          name: 'Amazon Spring'
+          productId: 14
         },
         productsList: [4, 14]
       }
