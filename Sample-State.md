@@ -20,14 +20,15 @@
       }
     },
     cart: {
-      products: {
-        4: {
-          productId: 4
-        },
-        14: {
-          productId: 14
-        },
-        productsList: [4, 14]
+      1: {
+        id: 1,
+        productId: 4,
+        userId: 2
+      },
+      2: {
+        id: 2,
+        userId: 2,
+        productId: 14,
       }
     },
     reviews: {
