@@ -18,7 +18,7 @@
         username: 'bigArrau22',
         email: 'turtle@forest.go'
       }
-    }
+    },
     cart: {
       user: {
         id: 3,
@@ -40,7 +40,7 @@
         },
         productsList: [4, 14]
       }
-    }
+    },
     reviews: {
       1: {
         id: 1,
@@ -57,6 +57,11 @@
         score: 1
       }
     }
-  }
+  },
+  errors: { 
+    login: ['Invalid email and password combination']
+  },
+  session: { currentUserId: 3 }
+
 }
 ```
