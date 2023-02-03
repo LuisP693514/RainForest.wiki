@@ -39,6 +39,7 @@
 | `price`           | bigdecimal    | not null              |
 | `description `    | text          | not null              |
 | `name`            | string        | not null              |
+| `amount`          | bigInt        | not null              |
 | `created_at`      | datetime      | not null              |
 | `updated_at`      | datetime      | not null              |
 
