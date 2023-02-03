@@ -2,6 +2,8 @@
 
 ### 1. Hosting
 
+ - Going to be hosted on Render.com
+
 ### 2. User Auth and Guest Demo login
 
  - User can sign up, sign in, and sign out
