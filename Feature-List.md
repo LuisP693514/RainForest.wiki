@@ -29,7 +29,7 @@
  - Actively tries to find items as the user types in the search bar
  - Has autofill functionality
 
-### 7. Production README (2/16, 2023, 0.2 days)
+### 7. Production README (2/16/2023, 0.2 days)
 
 
 
