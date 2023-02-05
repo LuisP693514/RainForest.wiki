@@ -38,13 +38,14 @@
 | `id`              | bigint        | not null, primary key |
 | `price`           | decimal    | not null              |
 | `description`    | text          | not null              |
-| `bullet_desc` |text | not null, array |
-| `name`            | string        | not null, indexed, default |
+| `bullet_desc` |text | not null, array, default |
+| `name`            | string        | not null, indexed |
 | `amount`          |int        | not null              |
 | `created_at`      | datetime      | not null              |
 | `updated_at`      | datetime      | not null              |
 
  - indexed on `name`
+ - `bullet_desc` has default value of `[]`
  - `has_many reviews`
  - `has_many review_scores`
 
