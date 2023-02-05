@@ -48,6 +48,7 @@
  - `bullet_desc` has default value of `[]`
  - `has_many reviews`
  - `has_many review_scores`
+ - `has_one image`
 
 ## `reviews`
 
