@@ -36,10 +36,11 @@
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
 | `id`              | bigint        | not null, primary key |
-| `price`           | bigdecimal    | not null              |
-| `description `    | text          | not null              |
-| `name`            | string        | not null              |
-| `amount`          | bigInt        | not null              |
+| `price`           | decimal    | not null              |
+| `description`    | text          | not null              |
+| `bullet_desc` |text | not null, array |
+| `name`            | string        | not null, indexed, default |
+| `amount`          |int        | not null              |
 | `created_at`      | datetime      | not null              |
 | `updated_at`      | datetime      | not null              |
 
