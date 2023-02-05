@@ -9,6 +9,7 @@
 
  `products`
   - `GET /api/products` - used for search
+  - `GET /api/products/:id` - grab a single product
   
  `session`
   - `GET /api/session` - restore session
