@@ -3,9 +3,9 @@
  - `/`
    - `Home`
  - `/login`
-   - `SessionForm`
+   - `LoginForm`
  - `/signup`
-   - `SessionForm`
+   - `SignUpForm`
  - `/cart`
    - `cartIndex`
      - `cartIndexItems`
@@ -15,3 +15,5 @@
    - `productsIndex`
  - `/products/:productId/reviews`
    - `reviewsIndex`
+ - `/*`
+   - `404page`
